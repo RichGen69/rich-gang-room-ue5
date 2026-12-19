@@ -69,3 +69,7 @@ voice, Deepgram for speech in/out.
   Neon-Beach window, Anime alcove.
 - The Twilight Zone door never opens. That is a design decision,
   not a missing feature.
+
+---
+
+© Rich Gang AI Productions. Public viewing is not a license: this repository carries no open-source license and grants no rights to use, copy, modify, or commercialise the code, characters, world, or artwork. All rights reserved.
