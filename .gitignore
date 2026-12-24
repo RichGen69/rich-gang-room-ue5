@@ -68,3 +68,10 @@ Saved/
 *.apk
 *.aab
 .DS_Store
+
+# Unreal Engine generated output
+DerivedDataCache/
+Build/
+*.sln
+*.suo
+.vs/

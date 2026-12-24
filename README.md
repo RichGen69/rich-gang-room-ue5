@@ -10,7 +10,10 @@ voice, Deepgram for speech in/out.
 
 ## What exists today (honest)
 - This scaffold: `RichGangRoom.uproject` (target UE 5.4, PixelStreaming
-  plugin enabled) + `Config/DefaultEngine.ini` (starting render values).
+  plugin enabled, Blueprint-only — no C++ module is declared until a
+  real `Source/` tree lands) + `Config/DefaultEngine.ini` (starting
+  render values). `tools/validate_scaffold.py` checks scaffold
+  consistency without an editor (it does not claim a build).
 - `ROOM_SCENE_SPEC.md`: the room's look, layout, seats, and lighting.
 - The Flutter-side contract: `flutter_app/lib/core/pixel_stream_client.dart`
   — states, config, and the only implementation that exists, which
